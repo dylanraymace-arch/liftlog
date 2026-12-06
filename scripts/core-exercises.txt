@@ -1,0 +1,369 @@
+# Curated core exercise list. One per line:
+#   Name | aliases (comma separated) | measure | equipment | group
+# measure: w = reps + kg, r = bodyweight reps (optional +kg), a = assistable reps (band/assist + optional kg), t = seconds hold
+# equipment: bw db bb kb cable machine band rings bar smith ez other
+# group: push pull legs core mobility cardio skill
+
+## ---------- PULL: vertical ----------
+Pull-Up | pullup, pull up, pullups, overhand pull up, wide pull up | a | bar | pull
+Chin-Up | chinup, chin up, chins, underhand pull up, supinated pull up | a | bar | pull
+Neutral-Grip Pull-Up | hammer grip pull up, parallel grip pull up | a | bar | pull
+Weighted Pull-Up | weighted pullup, belt pull up | w | bar | pull
+Weighted Chin-Up | weighted chinup | w | bar | pull
+Pull-Up Negative | negative pull up, eccentric pull up, slow pull up lower | a | bar | pull
+Chin-Up Negative | negative chin up, eccentric chin up, chin up negatives, slow lower chin up | a | bar | pull
+Band-Assisted Pull-Up | assisted pull up band, banded pull up | a | band | pull
+Band-Assisted Chin-Up | assisted chin up band, banded chin up | a | band | pull
+Assisted Pull-Up Machine | assisted pull up machine, gravitron, assisted chin machine, assisted dip pull machine | w | machine | pull
+Flexed-Arm Hang | top hold, chin up hold, top of chin up hold, chin over bar hold | t | bar | pull
+Dead Hang | bar hang, passive hang, hang | t | bar | pull
+Active Hang | scap hang, active bar hang | t | bar | pull
+Scapular Pull-Up | scap pull up, scapula pulls, scap pulls | r | bar | pull
+Jumping Pull-Up | jump pull up | r | bar | pull
+Archer Pull-Up | archer pullup | r | bar | pull
+Typewriter Pull-Up | typewriter pullup | r | bar | pull
+One-Arm Chin-Up | one arm pull up, single arm chin up, OAC | a | bar | skill
+Muscle-Up | bar muscle up, muscleup | a | bar | skill
+Ring Muscle-Up | ring muscleup | a | rings | skill
+Ring Pull-Up | ring pullup | a | rings | pull
+L-Sit Pull-Up | l sit pullup | r | bar | pull
+Chest-to-Bar Pull-Up | c2b pull up, chest to bar | r | bar | pull
+Lat Pulldown | pulldown, lat pull down, lat pull, wide grip pulldown, cable pulldown | w | cable | pull
+Close-Grip Lat Pulldown | close grip pulldown, v bar pulldown, narrow pulldown | w | cable | pull
+Neutral-Grip Lat Pulldown | neutral pulldown, hammer grip pulldown | w | cable | pull
+Underhand Lat Pulldown | reverse grip pulldown, supinated pulldown, chin up pulldown | w | cable | pull
+Single-Arm Lat Pulldown | one arm pulldown, unilateral pulldown | w | cable | pull
+Machine Pulldown | plate loaded pulldown, hammer strength pulldown, lat pulldown machine | w | machine | pull
+Straight-Arm Pulldown | straight arm lat pulldown, lat prayer, stiff arm pulldown, pullover cable | w | cable | pull
+Dumbbell Pullover | pullover, db pullover | w | db | pull
+
+## ---------- PULL: horizontal ----------
+Seated Cable Row | low row, cable row, seated row, low cable row, machine row, low machine row, seated low row, cable low row | w | cable | pull
+Wide-Grip Cable Row | wide cable row, wide seated row | w | cable | pull
+Single-Arm Cable Row | one arm cable row, unilateral cable row | w | cable | pull
+Seated Machine Row | machine row, row machine, plate loaded row, hammer strength row, seated row machine, low machine row | w | machine | pull
+Chest-Supported Machine Row | chest supported row, supported row machine, iso row | w | machine | pull
+High Row Machine | high row, machine high row, hammer strength high row | w | machine | pull
+T-Bar Row | tbar row, landmine row, t bar | w | bb | pull
+Chest-Supported T-Bar Row | chest supported t bar, t bar machine row | w | machine | pull
+Barbell Row | bent over row, bent over barbell row, bb row, pendlay row | w | bb | pull
+Pendlay Row | dead stop row | w | bb | pull
+Dumbbell Row | one arm dumbbell row, single arm row, db row, bench row, kroc row | w | db | pull
+Chest-Supported Dumbbell Row | incline dumbbell row, seal row dumbbell, prone row | w | db | pull
+Seal Row | bench seal row, barbell seal row | w | bb | pull
+Kettlebell Row | kb row, one arm kettlebell row | w | kb | pull
+Renegade Row | plank row | w | db | pull
+Inverted Row | bodyweight row, australian pull up, aussie pull up, table row, smith machine row bodyweight | r | bar | pull
+Ring Row | ring rows, trx row, suspension row | r | rings | pull
+Elevated Ring Row | feet elevated ring row | r | rings | pull
+Single-Arm Ring Row | one arm ring row | r | rings | pull
+Face Pull | face pulls, rope face pull, cable face pull | w | cable | pull
+Band Face Pull | banded face pull | r | band | pull
+Band Pull-Apart | pull apart, band pull apart | r | band | pull
+Reverse Pec Deck | rear delt fly machine, reverse fly machine, rear delt machine, reverse pec fly | w | machine | pull
+Rear Delt Dumbbell Fly | rear delt fly, bent over reverse fly, reverse fly, rear delt raise | w | db | pull
+Cable Rear Delt Fly | cable reverse fly, rear delt cable cross | w | cable | pull
+Barbell Shrug | shrugs, bb shrug, trap shrug | w | bb | pull
+Dumbbell Shrug | db shrug, shrugs | w | db | pull
+Trap Bar Shrug | hex bar shrug | w | other | pull
+Upright Row | barbell upright row, cable upright row | w | bb | pull
+
+## ---------- ARMS ----------
+Barbell Curl | bicep curl barbell, bb curl, standing curl | w | bb | pull
+EZ-Bar Curl | ez curl, ez bar bicep curl | w | ez | pull
+Dumbbell Curl | bicep curl, db curl, dumbbell bicep curl, alternating curl | w | db | pull
+Hammer Curl | hammer curls, neutral grip curl, db hammer curl | w | db | pull
+Incline Dumbbell Curl | incline curl, seated incline curl | w | db | pull
+Preacher Curl | ez preacher curl, preacher | w | ez | pull
+Machine Preacher Curl | preacher curl machine, bicep curl machine, machine curl | w | machine | pull
+Cable Curl | cable bicep curl, straight bar cable curl | w | cable | pull
+Rope Hammer Curl | cable hammer curl, rope curl | w | cable | pull
+Bayesian Cable Curl | bayesian curl, behind body cable curl | w | cable | pull
+Concentration Curl | seated concentration curl | w | db | pull
+Spider Curl | prone curl | w | db | pull
+Reverse Curl | reverse grip curl, overhand curl | w | ez | pull
+Band Bicep Curl | banded bicep curl, banded curl | r | band | pull
+Ring Bicep Curl | ring curl, bodyweight curl, suspension curl | r | rings | pull
+Wrist Curl | forearm curl | w | db | pull
+Reverse Wrist Curl | wrist extension curl | w | db | pull
+Triceps Pushdown | tricep pushdown, cable pushdown, straight bar pushdown, triceps pressdown | w | cable | push
+Rope Pushdown | rope tricep pushdown, rope pressdown | w | cable | push
+Overhead Cable Triceps Extension | overhead rope extension, cable overhead extension, overhead tricep extension cable | w | cable | push
+Single-Arm Cable Triceps Extension | one arm pushdown, single arm pushdown | w | cable | push
+Skull Crusher | skullcrusher, lying triceps extension, ez skull crusher, french press | w | ez | push
+Dumbbell Overhead Triceps Extension | overhead tricep extension, db french press, seated overhead extension | w | db | push
+Dumbbell Kickback | tricep kickback, triceps kickback | w | db | push
+JM Press | jm press | w | bb | push
+Machine Triceps Extension | tricep extension machine, triceps machine | w | machine | push
+Seated Dip Machine | dip machine, tricep dip machine | w | machine | push
+Band Triceps Extension | banded tricep extension, band pushdown | r | band | push
+Bench Dip | bench dips, chair dip | r | bw | push
+Ring Triceps Extension | bodyweight tricep extension, ring skull crusher | r | rings | push
+Close-Grip Bench Press | close grip bench, cgbp | w | bb | push
+
+## ---------- PUSH: horizontal ----------
+Barbell Bench Press | bench press, bench, flat bench, bb bench, flat bench press | w | bb | push
+Incline Barbell Bench Press | incline bench, incline bench press, incline barbell press | w | bb | push
+Decline Barbell Bench Press | decline bench, decline press | w | bb | push
+Dumbbell Bench Press | db bench, flat dumbbell press, dumbbell chest press | w | db | push
+Incline Dumbbell Press | incline db press, incline dumbbell bench, incline dumbbell bench press | w | db | push
+Decline Dumbbell Press | decline db press | w | db | push
+Neutral-Grip Dumbbell Press | hammer grip db press, neutral db bench | w | db | push
+Dumbbell Floor Press | floor press dumbbell | w | db | push
+Floor Press | barbell floor press | w | bb | push
+Smith Machine Bench Press | smith bench | w | smith | push
+Smith Machine Incline Press | smith incline bench, smith incline | w | smith | push
+Machine Chest Press | chest press, chest press machine, seated chest press, hammer strength chest press | w | machine | push
+Incline Machine Press | incline chest press machine, incline hammer strength | w | machine | push
+Cable Chest Press | standing cable press | w | cable | push
+Pec Deck | pec fly, pec deck fly, butterfly machine, chest fly machine, machine fly | w | machine | push
+Cable Fly | cable crossover, cable flyes, cable chest fly, crossovers | w | cable | push
+Low-to-High Cable Fly | low cable fly, upward cable fly | w | cable | push
+High-to-Low Cable Fly | high cable fly, downward cable fly | w | cable | push
+Dumbbell Fly | db fly, chest fly, flat fly, dumbbell flyes | w | db | push
+Incline Dumbbell Fly | incline fly, incline flyes | w | db | push
+Push-Up | pushup, push up, press up, pressup, pushups | r | bw | push
+Knee Push-Up | kneeling push up, modified push up, knee pushup | r | bw | push
+Incline Push-Up | elevated hands push up, bench push up, incline pushup | r | bw | push
+Decline Push-Up | feet elevated push up, decline pushup | r | bw | push
+Diamond Push-Up | close grip push up, triangle push up, tricep push up | r | bw | push
+Wide Push-Up | wide grip push up | r | bw | push
+Archer Push-Up | archer pushup | r | bw | push
+Pseudo Planche Push-Up | ppp, pseudo planche pushup, planche lean push up | r | bw | push
+Weighted Push-Up | plate push up, vest push up | w | bw | push
+Ring Push-Up | ring pushup, trx push up | r | rings | push
+Elevated Ring Push-Up | feet elevated ring push up | r | rings | push
+Clap Push-Up | plyo push up, explosive push up | r | bw | push
+One-Arm Push-Up | single arm push up | r | bw | skill
+Push-Up Negative | eccentric push up, negative push up | r | bw | push
+Plank to Push-Up | up down plank | r | bw | push
+
+## ---------- PUSH: dips ----------
+Dip | dips, parallel bar dip, bar dip, chest dip, tricep dip | a | bar | push
+Weighted Dip | weighted dips, belt dip | w | bar | push
+Ring Dip | ring dips | a | rings | push
+Band-Assisted Dip | assisted dip band, banded dip | a | band | push
+Assisted Dip Machine | assisted dip, gravitron dip | w | machine | push
+Dip Negative | negative dip, eccentric dip | a | bar | push
+Straight Bar Dip | bar dip straight | r | bar | push
+Dip Support Hold | top dip hold, support hold, parallel bar support | t | bar | push
+Ring Support Hold | ring top hold, ring support, rto hold | t | rings | push
+
+## ---------- PUSH: vertical ----------
+Overhead Press | ohp, military press, standing press, barbell shoulder press, strict press, shoulder press barbell | w | bb | push
+Seated Dumbbell Shoulder Press | shoulder press, db shoulder press, dumbbell shoulder press, seated db press, dumbbell overhead press | w | db | push
+Standing Dumbbell Press | standing db press, standing shoulder press dumbbell | w | db | push
+Arnold Press | arnold dumbbell press | w | db | push
+Machine Shoulder Press | shoulder press machine, seated shoulder press machine, hammer strength shoulder press | w | machine | push
+Smith Machine Shoulder Press | smith overhead press, smith shoulder press | w | smith | push
+Kettlebell Press | kb press, single arm kettlebell press, kb overhead press | w | kb | push
+Landmine Press | landmine shoulder press, single arm landmine press | w | bb | push
+Push Press | barbell push press | w | bb | push
+Z Press | seated floor press overhead | w | bb | push
+Pike Push-Up | pike pushup, pike press up | r | bw | push
+Elevated Pike Push-Up | feet elevated pike push up, box pike push up, deficit pike push up | r | bw | push
+Wall Handstand Push-Up | hspu, handstand push up, wall hspu | r | bw | skill
+Handstand Push-Up Negative | negative hspu, eccentric handstand push up | r | bw | skill
+Lateral Raise | side raise, side lateral raise, db lateral raise, dumbbell lateral raise, lat raise, side delt raise | w | db | push
+Cable Lateral Raise | cable side raise, single arm cable lateral | w | cable | push
+Machine Lateral Raise | lateral raise machine, side delt machine | w | machine | push
+Front Raise | dumbbell front raise, front delt raise, plate front raise | w | db | push
+Lu Raise | lu raises | w | db | push
+Y-Raise | prone y raise, incline y raise, y raises | w | db | push
+Band Lateral Raise | banded lateral raise | r | band | push
+
+## ---------- LEGS: squat ----------
+Back Squat | squat, barbell squat, bb squat, high bar squat, low bar squat | w | bb | legs
+Front Squat | barbell front squat | w | bb | legs
+Goblet Squat | db goblet squat, kb goblet squat, kettlebell goblet squat | w | kb | legs
+Bodyweight Squat | air squat, squat bodyweight, squats | r | bw | legs
+Box Squat | squat to box | w | bb | legs
+Smith Machine Squat | smith squat | w | smith | legs
+Hack Squat | hack squat machine, machine hack squat | w | machine | legs
+Pendulum Squat | pendulum squat machine | w | machine | legs
+Belt Squat | belt squat machine | w | machine | legs
+Leg Press | machine leg press, 45 degree leg press, sled leg press, leg press machine | w | machine | legs
+Single-Leg Leg Press | one leg leg press, unilateral leg press | w | machine | legs
+Horizontal Leg Press | seated leg press | w | machine | legs
+Bulgarian Split Squat | bss, rear foot elevated split squat, rfess, bulgarians, split squat elevated | w | db | legs
+Split Squat | static lunge, split squats | w | db | legs
+Walking Lunge | lunges, db walking lunge, walking lunges | w | db | legs
+Reverse Lunge | back lunge, rear lunge, reverse lunges | w | db | legs
+Forward Lunge | lunge, front lunge | w | db | legs
+Lateral Lunge | side lunge | w | db | legs
+Curtsy Lunge | curtsy squat | w | db | legs
+Step-Up | box step up, db step up, step ups | w | db | legs
+Pistol Squat | pistol, single leg squat, one leg squat | r | bw | legs
+Assisted Pistol Squat | supported pistol, box pistol, pistol to box | r | bw | legs
+Shrimp Squat | shrimp | r | bw | legs
+Cossack Squat | side to side squat, cossack | r | bw | legs
+Sissy Squat | sissy squats | r | bw | legs
+Jump Squat | squat jump, jumping squat | r | bw | legs
+Wall Sit | wall squat hold | t | bw | legs
+Leg Extension | leg extensions, quad extension, knee extension machine | w | machine | legs
+Single-Leg Extension | one leg leg extension | w | machine | legs
+Reverse Nordic | reverse nordic curl, reverse nordics | r | bw | legs
+Spanish Squat | band spanish squat | t | band | legs
+
+## ---------- LEGS: hinge / posterior ----------
+Deadlift | conventional deadlift, barbell deadlift, bb deadlift, dl | w | bb | legs
+Sumo Deadlift | sumo dl | w | bb | legs
+Trap Bar Deadlift | hex bar deadlift, trap bar dl | w | other | legs
+Romanian Deadlift | rdl, barbell rdl, romanian dl | w | bb | legs
+Dumbbell Romanian Deadlift | db rdl, dumbbell rdl | w | db | legs
+Single-Leg Romanian Deadlift | sl rdl, single leg rdl, one leg rdl, single leg deadlift | w | db | legs
+Stiff-Leg Deadlift | sldl, stiff legged deadlift | w | bb | legs
+Kettlebell Deadlift | kb deadlift | w | kb | legs
+Good Morning | good mornings, barbell good morning | w | bb | legs
+Hip Thrust | barbell hip thrust, glute thrust, bb hip thrust | w | bb | legs
+Hip Thrust Machine | machine hip thrust, glute drive | w | machine | legs
+Single-Leg Hip Thrust | one leg hip thrust | r | bw | legs
+Glute Bridge | bridge, hip bridge, bodyweight glute bridge | w | bw | legs
+Single-Leg Glute Bridge | one leg bridge | r | bw | legs
+Cable Pull-Through | pull through, cable pullthrough | w | cable | legs
+Cable Glute Kickback | glute kickback, cable kickback, donkey kick cable | w | cable | legs
+Glute Kickback Machine | kickback machine, glute machine | w | machine | legs
+Hip Abduction Machine | abductor machine, hip abduction, outer thigh machine, abductors | w | machine | legs
+Hip Adduction Machine | adductor machine, hip adduction, inner thigh machine, adductors | w | machine | legs
+Banded Lateral Walk | monster walk, band side walk, crab walk | r | band | legs
+Back Extension | hyperextension, 45 degree back extension, roman chair back extension, hyper | w | machine | legs
+Reverse Hyperextension | reverse hyper | w | machine | legs
+Lying Leg Curl | leg curl, hamstring curl, prone leg curl | w | machine | legs
+Seated Leg Curl | seated hamstring curl, leg curl seated | w | machine | legs
+Standing Leg Curl | single leg curl machine | w | machine | legs
+Nordic Hamstring Curl | nordic curl, nordics, nordic | a | bw | legs
+Glute-Ham Raise | ghr, glute ham raise | a | machine | legs
+Slider Hamstring Curl | sliding leg curl, towel leg curl | r | bw | legs
+Swiss Ball Hamstring Curl | stability ball leg curl, ball leg curl | r | other | legs
+Kettlebell Swing | kb swing, russian swing, two hand swing | w | kb | legs
+Single-Arm Kettlebell Swing | one arm kb swing | w | kb | legs
+
+## ---------- LEGS: calves / tib ----------
+Standing Calf Raise | calf raise, calf raises, calf raise machine | w | machine | legs
+Seated Calf Raise | seated calf raise machine, soleus raise | w | machine | legs
+Leg Press Calf Raise | calf press, calf press on leg press | w | machine | legs
+Single-Leg Calf Raise | one leg calf raise | w | bw | legs
+Smith Machine Calf Raise | smith calf raise | w | smith | legs
+Tibialis Raise | tib raise, tib bar, tibialis anterior raise | w | other | legs
+
+## ---------- CORE ----------
+Plank | front plank, forearm plank | t | bw | core
+Side Plank | side planks | t | bw | core
+Hollow Body Hold | hollow hold, hollow body | t | bw | core
+Hollow Body Rock | hollow rock | r | bw | core
+Arch Hold | superman hold, arch body hold | t | bw | core
+Superman | supermans | r | bw | core
+Dead Bug | deadbug, dead bugs | r | bw | core
+Bird Dog | bird dogs | r | bw | core
+Crunch | crunches, sit up crunch | r | bw | core
+Sit-Up | situp, sit ups | r | bw | core
+Cable Crunch | kneeling cable crunch, rope crunch | w | cable | core
+Ab Crunch Machine | crunch machine, ab machine | w | machine | core
+Decline Sit-Up | decline crunch | r | bw | core
+Hanging Knee Raise | knee raise, hanging knee raises | r | bar | core
+Hanging Leg Raise | leg raise hanging, hanging leg raises, hlr | r | bar | core
+Toes-to-Bar | t2b, toes to bar | r | bar | core
+Captain's Chair Knee Raise | captains chair, vertical knee raise, roman chair knee raise | r | other | core
+Lying Leg Raise | leg raise, leg raises, floor leg raise | r | bw | core
+Reverse Crunch | reverse crunches | r | bw | core
+Ab Wheel Rollout | ab roller, rollout, ab wheel, ab rollout | r | other | core
+Pallof Press | pallof, anti rotation press | w | cable | core
+Cable Woodchopper | woodchop, wood chopper, cable chop | w | cable | core
+Russian Twist | russian twists | w | bw | core
+Bicycle Crunch | bicycle crunches | r | bw | core
+Mountain Climber | mountain climbers | r | bw | cardio
+L-Sit | l sit hold, lsit | t | bw | skill
+Tuck L-Sit | tuck sit | t | bw | skill
+V-Up | v ups, jackknife | r | bw | core
+Dragon Flag | dragon flags | r | bw | core
+Dragon Flag Negative | eccentric dragon flag, half lay dragon flag | r | bw | core
+Copenhagen Plank | copenhagen, copenhagen side plank, adductor plank | t | bw | core
+Plank Drag | kb plank drag | r | kb | core
+Suitcase Carry | single arm carry | t | kb | core
+Farmer's Carry | farmers walk, farmer carry, farmers carry | t | db | core
+Windshield Wiper | windshield wipers, wipers | r | bar | core
+Back Lever | back lever hold | t | bar | skill
+Front Lever | front lever hold | t | bar | skill
+Tuck Front Lever | tuck front lever hold, tuck fl | t | bar | skill
+Advanced Tuck Front Lever | adv tuck front lever | t | bar | skill
+Front Lever Raise | front lever pulls, tuck front lever raise | r | bar | skill
+Skin the Cat | german hang, skin the cat progression | r | rings | skill
+
+## ---------- SKILLS / BALANCE ----------
+Wall Handstand Hold | wall handstand, handstand against wall, chest to wall handstand | t | bw | skill
+Freestanding Handstand | handstand, handstand hold, free handstand | t | bw | skill
+Handstand Kick-Up | kick up to handstand | r | bw | skill
+Crow Pose | crow, bakasana, frog stand | t | bw | skill
+Planche Lean | planche leans | t | bw | skill
+Tuck Planche | tuck planche hold | t | bw | skill
+Human Flag | flag | t | bar | skill
+Headstand | tripod headstand | t | bw | skill
+
+## ---------- MOBILITY / STRETCH ----------
+Deep Squat Hold | squat hold, deep squat, resting squat | t | bw | mobility
+Couch Stretch | hip flexor couch stretch | t | bw | mobility
+Kneeling Hip Flexor Stretch | hip flexor stretch, half kneeling hip flexor stretch, lunge stretch | t | bw | mobility
+90/90 Hip Stretch | 90 90, ninety ninety, 90/90 | t | bw | mobility
+Pigeon Stretch | pigeon pose, pigeon | t | bw | mobility
+Frog Stretch | frog pose | t | bw | mobility
+Butterfly Stretch | butterfly | t | bw | mobility
+Pancake Stretch | pancake, seated straddle | t | bw | mobility
+Seated Forward Fold | pike stretch, seated pike, forward fold, hamstring stretch | t | bw | mobility
+Standing Hamstring Stretch | standing pike | t | bw | mobility
+Jefferson Curl | jefferson curls | w | db | mobility
+World's Greatest Stretch | worlds greatest stretch, wgs | r | bw | mobility
+Cat-Cow | cat cow | r | bw | mobility
+Child's Pose | childs pose | t | bw | mobility
+Cobra Stretch | cobra, upward dog | t | bw | mobility
+Downward Dog | down dog | t | bw | mobility
+Thread the Needle | thoracic rotation, thread needle | r | bw | mobility
+Open Book Stretch | open books, t spine open book | r | bw | mobility
+Thoracic Extension on Foam Roller | t spine extension, foam roller thoracic | r | other | mobility
+Band Shoulder Dislocate | shoulder dislocates, pass throughs, band dislocates, stick pass through | r | band | mobility
+Shoulder CARs | shoulder controlled articular rotations, shoulder circles | r | bw | mobility
+Hip CARs | hip controlled articular rotations, hip circles | r | bw | mobility
+Band External Rotation | external rotation, banded external rotation, er band | w | band | mobility
+Cable External Rotation | cable er, rotator cuff external rotation | w | cable | mobility
+Band Internal Rotation | internal rotation band | r | band | mobility
+Doorway Pec Stretch | pec stretch, chest stretch | t | bw | mobility
+Lat Stretch | lat hang stretch, bench lat stretch | t | bw | mobility
+German Hang Stretch | german hang | t | rings | mobility
+Wrist Stretch | wrist prep, wrist mobility | t | bw | mobility
+Calf Stretch | wall calf stretch, standing calf stretch | t | bw | mobility
+Ankle Dorsiflexion Stretch | knee to wall, ankle mobility, kneeling ankle stretch | r | bw | mobility
+Bridge | wheel pose, back bridge, full bridge | t | bw | mobility
+Foam Roll | foam rolling, foam roller | t | other | mobility
+Neck CARs | neck circles | r | bw | mobility
+Scorpion Stretch | scorpions | r | bw | mobility
+Cossack Stretch | side lunge stretch | t | bw | mobility
+
+## ---------- CARDIO / CONDITIONING ----------
+Rowing Machine | rowing stationary, stationary rowing, rower, erg, concept 2, row erg, rowing | t | machine | cardio
+Assault Bike | air bike, echo bike, fan bike | t | machine | cardio
+Stationary Bike | exercise bike, bike, cycling | t | machine | cardio
+Treadmill Run | treadmill, running, run, jog | t | machine | cardio
+Incline Treadmill Walk | incline walk, treadmill walk | t | machine | cardio
+Stair Climber | stairmaster, stair machine, stepmill | t | machine | cardio
+Elliptical | cross trainer | t | machine | cardio
+SkiErg | ski erg, ski machine | t | machine | cardio
+Jump Rope | skipping, skipping rope, rope skipping | t | other | cardio
+Burpee | burpees | r | bw | cardio
+Box Jump | box jumps | r | other | cardio
+Sled Push | prowler push, prowler | t | other | cardio
+Battle Ropes | battle rope | t | other | cardio
+Jumping Jacks | star jumps | r | bw | cardio
+Walk | walking, steps | t | bw | cardio
+
+## ---------- KETTLEBELL / OLYMPIC ----------
+Kettlebell Clean | kb clean | w | kb | legs
+Kettlebell Snatch | kb snatch | w | kb | legs
+Kettlebell Clean and Press | kb clean and press, clean and press | w | kb | push
+Turkish Get-Up | tgu, get up, kettlebell turkish get up | w | kb | core
+Kettlebell Halo | halo, kb halo | w | kb | mobility
+Kettlebell Windmill | windmill, kb windmill | w | kb | core
+Power Clean | clean, barbell clean | w | bb | legs
+Hang Clean | hang power clean | w | bb | legs
+Snatch | power snatch, barbell snatch | w | bb | legs
+Thruster | barbell thruster, db thruster | w | bb | legs
+Wall Ball | wall balls, med ball wall throw | r | other | legs
+Medicine Ball Slam | ball slam, slam ball, med ball slam | r | other | core
