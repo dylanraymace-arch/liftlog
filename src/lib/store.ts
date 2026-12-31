@@ -9,6 +9,7 @@ export interface AppData {
   templates: Template[];
   custom: Exercise[]; // exercises the user added
   defaultRest: number; // seconds
+  goals?: string; // sent with every "Copy for ChatGPT / Claude"
 }
 
 const KEY = 'liftlog.v1';

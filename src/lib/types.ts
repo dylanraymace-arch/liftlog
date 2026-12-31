@@ -26,6 +26,8 @@ export interface LoggedExercise {
   supersetWithNext?: boolean;
   rest?: number; // seconds
   targets?: { reps?: number; kg?: number; secs?: number; band?: string }[]; // what was suggested
+  note?: string; // e.g. "last 2 negatives were fast"
+  rir?: number; // reps left in the tank on the last set (3 = 3 or more)
 }
 
 export interface Session {
@@ -34,6 +36,7 @@ export interface Session {
   start: number; // epoch ms
   end?: number;
   items: LoggedExercise[];
+  note?: string; // how the whole workout felt
 }
 
 export interface Template {

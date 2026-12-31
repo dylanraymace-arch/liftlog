@@ -147,6 +147,14 @@ function Workout({ s, onRest, toast }: { s: Session; onRest: (secs: number) => v
         <button className="btn primary block" onClick={() => setPicking(true)}>
           + Add exercise
         </button>
+        {s.items.length > 0 && (
+          <div style={{ marginTop: 16 }}>
+            <div className="muted small" style={{ marginBottom: 6 }}>
+              Workout note (optional)
+            </div>
+            <NoteBox value={s.note ?? ''} placeholder="Sleep, energy, how it felt…" onChange={(v) => editActive((a) => void (a.note = v || undefined))} />
+          </div>
+        )}
       </div>
       {picking && (
         <Picker
@@ -173,6 +181,8 @@ function ExerciseCard(props: { i: number; it: LoggedExercise; ex: Exercise; cls:
   const showKg = ex.m === 'w' || it.sets.some((x) => x.kg != null);
   const step = weightStep(ex);
   const band = it.sets[0]?.band ?? '';
+  const lastNote = hist[0]?.note;
+  const [noteOpen, setNoteOpen] = useState(!!it.note);
 
   const edit = (fn: (x: LoggedExercise) => void) => editActive((s) => fn(s.items[i]));
   const setBand = (b: string) => edit((x) => x.sets.forEach((st) => (st.band = b)));
@@ -194,6 +204,7 @@ function ExerciseCard(props: { i: number; it: LoggedExercise; ex: Exercise; cls:
               'New — log what you do today'
             )}
           </div>
+          {lastNote && <div className="hint last-note">📝 Last time: {lastNote}</div>}
         </div>
         {!last && (
           <button
@@ -309,8 +320,47 @@ function ExerciseCard(props: { i: number; it: LoggedExercise; ex: Exercise; cls:
             No weight
           </button>
         )}
+        {!timed && (
+          <button
+            className={'chip' + (it.rir != null ? ' on' : '')}
+            title="Reps in reserve: how many more good reps you could have done on your last set"
+            onClick={() => edit((x) => void (x.rir = RIR_CYCLE[(RIR_CYCLE.indexOf(x.rir) + 1) % RIR_CYCLE.length]))}
+          >
+            {it.rir == null ? 'Reps left in tank?' : `${it.rir >= 3 ? '3+' : it.rir} left in tank`}
+          </button>
+        )}
+        {!noteOpen && (
+          <button className="chip" onClick={() => setNoteOpen(true)}>
+            + Note
+          </button>
+        )}
       </div>
+      {noteOpen && (
+        <NoteBox
+          value={it.note ?? ''}
+          placeholder="e.g. last 2 reps were fast, felt it in my shoulder…"
+          autoFocus={!it.note}
+          onChange={(v) => edit((x) => void (x.note = v || undefined))}
+        />
+      )}
     </div>
+  );
+}
+
+// Tap to cycle: not set → 3+ → 2 → 1 → 0 (couldn't do another) → not set.
+const RIR_CYCLE: (number | undefined)[] = [undefined, 3, 2, 1, 0];
+
+// ---------------------------------------------------------------- note box
+function NoteBox({ value, placeholder, autoFocus, onChange }: { value: string; placeholder: string; autoFocus?: boolean; onChange: (v: string) => void }) {
+  return (
+    <textarea
+      className="note"
+      rows={2}
+      value={value}
+      placeholder={placeholder}
+      autoFocus={autoFocus}
+      onChange={(e) => onChange(e.target.value)}
+    />
   );
 }
 

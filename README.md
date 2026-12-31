@@ -8,6 +8,10 @@ It works offline, and all data stays on the phone (use **Progress → Save backu
   to start the rest timer, then **Finish**. The first time, start an empty workout, name it and add exercises.
 - 🔗 on an exercise links it to the one below as a superset (rest only starts after the second one).
 - **Progress** → % change per exercise, charts with personal records, workouts per week, history.
+- **+ Note** and **Reps left in tank?** on each exercise: notes and effort (RIR) are saved with the workout.
+- **Ask ChatGPT / Claude** (Progress tab): copies the last 4 weeks, 12 weeks or everything, with a built-in
+  coaching brief (`src/lib/coachBrief.ts`) covering goals, RIR, progressive overload, volume and mobility. Paste it into any AI chat.
+  Personal goals are editable under Settings.
 
 ## Progression rules (`src/lib/progression.ts`)
 - Bodyweight: +1 rep on one set at a time (6,6,6,6 → 7,6,6,6 → 7,7,6,6 …); holds add 5s.

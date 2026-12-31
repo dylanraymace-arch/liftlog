@@ -1,6 +1,8 @@
 import { useMemo, useRef, useState } from 'react';
 import { useLibrary } from '../lib/library';
 import { bandOf, change, metricInfo, series, weeklyCounts, type Change } from '../lib/metrics';
+import { DEFAULT_GOALS } from '../lib/coachBrief';
+import { copyText, exportText, type ExportRange } from '../lib/exportText';
 import { summarize } from '../lib/progression';
 import { exportJson, importJson, update, useData } from '../lib/store';
 import type { Exercise, Session } from '../lib/types';
@@ -118,6 +120,8 @@ function Overview({ go, toast }: { go: (v: View) => void; toast: (m: string) => 
         </p>
       )}
 
+      <AskAi toast={toast} />
+
       <h2>History</h2>
       {[...done].reverse().map((s) => (
         <button key={s.id} className="list-item" onClick={() => go({ kind: 'session', id: s.id })}>
@@ -175,6 +179,7 @@ function ExerciseDetail({ id, back }: { id: string; back: () => void }) {
             <div className="muted small">
               {fmtDate(s.start, true)} · {s.template}
             </div>
+            {it.note && <div className="note-view">📝 {it.note}</div>}
           </span>
           {prTimes.has(s.start) && <span style={{ color: 'var(--warn)', fontWeight: 700, fontSize: 13 }}>★ PR</span>}
         </div>
@@ -185,7 +190,7 @@ function ExerciseDetail({ id, back }: { id: string; back: () => void }) {
 
 // ---------------------------------------------------------------- session detail
 function SessionDetail({ id, back, toast }: { id: string; back: () => void; toast: (m: string) => void }) {
-  const { sessions } = useData();
+  const { sessions, goals } = useData();
   const { byId } = useLibrary();
   const s: Session | undefined = sessions.find((x) => x.id === id);
   if (!s) return null;
@@ -198,6 +203,14 @@ function SessionDetail({ id, back, toast }: { id: string; back: () => void; toas
       <p className="muted" style={{ marginTop: 0 }}>
         {fmtDate(s.start, true)} · {Math.round(((s.end ?? s.start) - s.start) / 60000)} min
       </p>
+      {s.note && <p className="note-view" style={{ fontSize: 15 }}>📝 {s.note}</p>}
+      <button
+        className="btn primary block"
+        style={{ margin: '8px 0 4px' }}
+        onClick={async () => toast((await copyText(exportText(sessions, byId, 'last', Date.now(), s, goals))) ? 'Copied — paste into ChatGPT or Claude' : 'Copy failed')}
+      >
+        Copy for ChatGPT / Claude
+      </button>
       {s.items.map((it, i) => {
         const ex = byId.get(it.exId);
         return (
@@ -206,6 +219,7 @@ function SessionDetail({ id, back, toast }: { id: string; back: () => void; toas
               <b>{ex?.n ?? 'Unknown exercise'}</b>
               {it.supersetWithNext && <span className="ss-tag"> · superset ↓</span>}
               <div className="muted small">{ex ? summarize(ex, it.sets) : ''}</div>
+              {it.note && <div className="note-view">📝 {it.note}</div>}
             </span>
           </div>
         );
@@ -223,6 +237,56 @@ function SessionDetail({ id, back, toast }: { id: string; back: () => void; toas
         Delete this workout
       </button>
     </div>
+  );
+}
+
+// ---------------------------------------------------------------- goals (sent with AI copy)
+function GoalsBox() {
+  const { goals } = useData();
+  return (
+    <div style={{ marginBottom: 16 }}>
+      <div className="muted small" style={{ marginBottom: 6 }}>
+        My goals (included when you copy for ChatGPT / Claude)
+      </div>
+      <textarea
+        className="note"
+        rows={3}
+        value={goals ?? ''}
+        placeholder={DEFAULT_GOALS}
+        onChange={(e) => update((d) => void (d.goals = e.target.value || undefined))}
+      />
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------- copy for AI
+function AskAi({ toast }: { toast: (m: string) => void }) {
+  const { sessions, goals } = useData();
+  const { byId } = useLibrary();
+  const copy = async (range: ExportRange) => {
+    const txt = exportText(sessions, byId, range, Date.now(), undefined, goals);
+    if (!txt) return toast('No workouts in that range yet');
+    toast((await copyText(txt)) ? 'Copied — paste into ChatGPT or Claude' : 'Copy failed');
+  };
+  return (
+    <>
+      <h2>Ask ChatGPT / Claude</h2>
+      <p className="muted small" style={{ marginTop: 0 }}>
+        Copies your history, notes, effort and trends, plus a built-in coaching brief (your goals, reps in reserve, progressive overload).
+        Paste it into any AI chat and ask nothing else. Edit your goals under Settings below.
+      </p>
+      <div className="row" style={{ gap: 6 }}>
+        <button className="btn sm block" onClick={() => copy('4w')}>
+          Last 4 weeks
+        </button>
+        <button className="btn sm block" onClick={() => copy('12w')}>
+          Last 12 weeks
+        </button>
+        <button className="btn sm block" onClick={() => copy('all')}>
+          Everything
+        </button>
+      </div>
+    </>
   );
 }
 
@@ -250,6 +314,7 @@ function Backup({ toast, defaultRest }: { toast: (m: string) => void; defaultRes
   return (
     <>
       <h2>Settings & backup</h2>
+      <GoalsBox />
       <div className="muted small" style={{ marginBottom: 6 }}>
         Default rest timer
       </div>
